@@ -90,9 +90,11 @@ section[id]{scroll-margin-top:76px}
   .ph{padding:92px 0 22px}
   .ph .lead{font-size:15px}
   .ph .stage{margin-top:26px}
-  .ph~.strip .row,.hero~.strip .row{display:none}
-  .ph~.strip,.hero~.strip{padding:0}
-  .ph~.strip-words,.hero~.strip .strip-words{margin-top:0}
+  /* 流れる絵はスマホでも残す。棚と比較ページは小さめにして、本文までの距離を伸ばさない */
+  .ph~.strip{padding:16px 0 4px}
+  .ph~.strip .row{gap:12px}
+  .ph~.strip .row img{width:168px;border-radius:14px}
+  .ph~.strip .strip-words{margin-top:14px;padding:9px 0}
   .chips.jump a{font-size:13px;padding:8px 13px}
   .hero{padding-bottom:36px}
   #concept{padding-top:44px}
